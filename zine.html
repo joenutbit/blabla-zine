@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/blabla-favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/blabla-favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/blabla-favicon/favicon-16x16.png">
+    <link rel="manifest" href="assets/blabla-favicon/site.webmanifest">
+    <link href="styles.css" type="text/css" rel="stylesheet">
+    <title>zine | BLa Bla BLA</title>
+</head>
+<body>
+    <main>
+        <!-- EVERYPAGE navigation bar menu used across whole site -->
+        <div class="topnav" id="myTopnav">
+            <a  href="index.html">home</a>
+            <a class="active" href="#zine">zine</a>
+            <a href="shop.html">shop</a>
+            <a href="game.html">game</a>
+            <a href="info.html">info</a>
+            <a href="javascript:void(0);" class="burgerIcon" onclick="burgerFunction()"><img src="assets/gifs/burger4.gif" alt="hamburger menu gif"></a>
+            <img id="hidingCow" src="assets/gifs/cow.gif" alt="tiny dancing cow gif" onclick="cowSound()" title="font size changer below">
+        </div>
+        <!-- EVERYPAGE font size changer displayed -->
+        <div class="fontSizeChanger">
+            <span class="small" id="smallA">a</span>
+            <span class="medium" id="mediumA">ă</span>
+            <span class="large" id="largeA">â</span>
+        </div>
+        <!-- ZINEPAGE content -->
+        <h1>a handmade zine...</h1>
+        <img src="assets/gifs/hand.gif" alt="hand GIF punching out of screen" onclick="wrongFingers()">
+        <h2>look at it</h2>
+        <h3 class="highlight desktop-only">click fingers for more pages</h3>
+        <!-- CAROUSEL STARTS -->
+        <div class="carousel desktop-only">
+            <!-- finger pointing GIFs for changing zine pages -->
+            <div class="carouselButtons">
+                <button
+                    class="carouselButton carouselButtonPrev"
+                    aria-label="carouselButtonPrev"
+                    onclick="plusDivs(-1)" onmouseup="correctFingers()"
+                >
+                <img src="assets/gifs/arrow-left.gif" alt="finger pointing left">
+                </button>
+                <button
+                    class="carouselButton carouselButtonNext"
+                    aria-label="carouselButtonNext"
+                    onclick="plusDivs(1)" onmouseup="correctFingers()"
+                >
+                <img src="assets/gifs/arrow-right.gif" alt="finger pointing right">
+                </button> 
+            </div>
+            <!-- images for zine can be called by plusDivs() function via zineScript.js -->
+            <!-- NOTE: landscape zine pages display on desktop only -->
+            <div class="zineContainerDesktop" role="group" aria-roledescription="carousel" aria-label="bla bla zine">
+                <div class="zinePage">
+                    <img class="zine-images w3-animate-right" src="assets/zine/blabla-ageism.jpg" alt="zine page on parents and becoming children again">
+                </div>
+                <div class="zinePage">
+                    <img class="zine-images w3-animate-right" src="assets/zine/blabla-dreams.jpg" alt="zine page on dreams and nightmares">
+                </div>
+                <div class="zinePage">
+                    <img class="zine-images w3-animate-right" src="assets/zine/blabla-mother.jpg" alt="zine page on where humans come from">
+                </div>
+                <div class="zinePage">
+                    <img class="zine-images w3-animate-right" src="assets/zine/blabla-myth.jpg" alt="zine page on myths of mother nature">
+                </div>
+                <div class="zinePage">
+                    <img class="zine-images w3-animate-right" src="assets/zine/blabla-nature.jpg" alt="zine page on struggling to express the problems of being human">
+                </div>
+                <div class="zinePage">
+                    <img class="zine-images w3-animate-right" src="assets/zine/blabla-pleasure.jpg" alt="zine page on being queer getting drunk and waiting in the queue for the bathroom">
+                </div>
+            </div>
+        </div>
+        <!-- NOTE: portrait zine pages display on phone-size screen only -->
+        <div class="zineContainerPhone phone-only">
+            <img class="zine-images" src="assets/zine/blablaPortrait-thinker.jpg" alt="zine page with colourful drawing, plus person drawn in grey thinking with hand on head and thought bubble saying 'fitting in'">
+            <img class="zine-images" src="assets/zine/blablaPortrait-fake1.jpg" alt="zine page with drawings and photos of avatars of real and fake influencers">
+            <img class="zine-images" src="assets/zine/blablaPortrait-fake2.jpg" alt="zine page with text 'venerate the youth' and boy peeing over a city with some more drawings of avatars of unknown people">
+        </div>
+        <!-- messages accompany zine to indicate more images on the other size screen-->
+        <div class="phone-only">
+            <p class="highlight"><em>*more zine pages available on desktop site only</em></p>
+        </div>
+        <div class="desktop-only">
+            <p class="highlight"><em>*even more zine pages available on mobile site (or shrink your browser window to see)</em></p>
+        </div>
+        <p>zine pages compiled from words and images created in Saigon at conversations of 'bla bla' club back in 2020 & 2021.</p>
+    </main>
+    <!-- Footer contains all soundeffect files which are preloaded on page load, and .js script files -->
+    <footer>
+        <audio id="sound-cownotcow" preload="auto">
+            <source src="assets/sounds/undertale_weirdbirds.mp3" type="audio/mpeg">
+        </audio>
+        <audio id="sound-sans" preload="auto">
+            <source src="assets/sounds/undertale_sans.mp3" type="audio/mpeg">
+        </audio>
+        <audio id="sound-deep" preload="auto">
+            <source src="assets/sounds/undertale_deep.mp3" type="audio/mpeg">
+        </audio>
+        <script src="scripts/zineScript.js"></script>
+        <script src="scripts/burgerScript.js"></script>
+        <script src="scripts/styleScript.js"></script>
+    </footer>
+</body>
+</html>

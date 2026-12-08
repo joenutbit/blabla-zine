@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/blabla-favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/blabla-favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/blabla-favicon/favicon-16x16.png">
+    <link rel="manifest" href="assets/blabla-favicon/site.webmanifest">
+    <link href="styles.css" type="text/css" rel="stylesheet">
+    <title>game | BLa Bla BLA</title>
+</head>
+<body>
+    <main>
+        <!-- EVERYPAGE navigation bar menu used across whole site -->
+        <div class="topnav" id="myTopnav">
+            <a href="index.html">home</a>
+            <a href="zine.html">zine</a>
+            <a href="shop.html">shop</a>
+            <a class="active" href="#game">game</a>
+            <a href="info.html">info</a>
+            <a href="javascript:void(0);" class="burgerIcon" onclick="burgerFunction()"><img src="assets/gifs/burger4.gif" alt="hamburger menu gif"></a>
+            <img id="hidingCow" src="assets/gifs/cow.gif" alt="tiny dancing cow gif" onclick="cowSound()" title="font size changer below">
+        </div>
+        <!-- EVERYPAGE font size changer displayed -->
+        <div class="fontSizeChanger">
+                <span class="small" id="smallA">a</span>
+                <span class="medium" id="mediumA">ă</span>
+                <span class="large" id="largeA">â</span>
+        </div>
+        <!-- GAMEPAGE content -->
+        <h1 class="desktop-only">click things...</h1>
+        <h1 class="phone-only">tap for new question...</h1>
+        <!-- the following is used to display a window for a hidden cat that user reveals by hovering mouse over a GIF below - as there is no hover with phone users, this is disabled when screen is shrunk to phone-size -->
+        <div class="flex-container desktop-only">
+            <div class="hiddenMessages desktop-only" title="leave me alone" onclick="windowSound()">
+                <img id="hidden-cat" src="assets/gifs/cat-red-eye.gif" alt="white cat with red eyes pawing at the screen">
+            </div>
+        </div>
+        <!-- this will also be hidden on phone-size screens -->
+        <h3 class="desktop-only highlight">use your mouse wisely</h3>
+        <div class="gif-container desktop-only">
+            <img id="cat-revealer" src="assets/gifs/doreamonandmouse.gif" onclick="squeakSound()" onmouseleave="somethingDiedSound()" alt="doreamon walking from left to right then scared by a mouse and falls backwards">
+        </div>
+        <button id="btn-question" class="retroButton" onclick="newQuestion()" onmouseup="newQnBtnSound()" title="click for new question">New Question</button>
+        <!-- Questions will display here -->
+        <div id="questionDisplay" class="highlight">
+            <!-- empty <p> tag holds space for generated question -->
+            <p class="questionText" id="randomQuestion"></p>
+        </div>
+        <!-- canvas container can be drawn on using gameCanvasScript.js -->
+        <!-- NOTE: this <canvas> is visible on desktop only & is mouse activated -->
+        <div class="canvasContainer desktop-only">
+            <canvas id="game-canvas" width="800" height="400"></canvas>
+        </div>
+        <!-- NOTE: this <canvas> is visible on phone-size screen only & is touch activated -->
+        <div class="canvasContainer phone-only">
+            <canvas id="game-canvas-phone" width="400" height="600"></canvas>
+        </div>
+        <!-- canvas explainer & message to warn medium size screen users about non-optimal drawing -->
+        <p class="desktop-only">Write or draw your answers in the box above!</p>
+        <p class="phone-only">Use your nose (or finger) to draw in the box!</p>
+        <p class="small-screen-only warning"><em>please widen your window for optimal drawing with a mouse</em><br><em>or narrow it if you are using a touchscreen device</em><br></p>
+        <!-- clear canvas button disguised as 'submit' button -->
+        <button id="clear-canvas" class="retroButton smallerButton" onclick="clearCanvas() || clearCanvas2()" onmouseup="submitQnBtnSound()">submit</button>
+        <!-- positions 'hiddencat' in a box on permanent display for phone-size screen only -->
+        <div class="flex-container phone-only">
+            <div class="hiddenMessages phone-only">
+                <img src="assets/gifs/cat-red-eye.gif" alt="white cat with red eyes pawing at the screen">
+            </div>
+        </div>
+    </main>
+    <!-- Footer contains all soundeffect files which are preloaded on page load, and .js script files -->
+    <footer>
+        <audio id="sound-cownotcow" preload="auto">
+            <source src="assets/sounds/undertale_weirdbirds.mp3" type="audio/mpeg">
+        </audio>
+        <audio id="sound-squeak" preload="auto">
+            <source src="assets/sounds/undertale_sqek.mp3" type="audio/mpeg">
+        </audio>
+        <audio id="sound-boom" preload="auto">
+            <source src="assets/sounds/undertale_damage.mp3" type="audio/mpeg">
+        </audio>
+        <audio id="sound-something-died" preload="auto">
+            <source src="assets/sounds/undertale_floweyhitsound.mp3" type="audio/mpeg">
+        </audio>
+        <audio id="sound-question" preload="auto">
+            <source src="assets/sounds/undertale_undernet.mp3" type="audio/mpeg">
+        </audio>
+        <audio id="sound-wonderful" preload="auto">
+            <source src="assets/sounds/undertale_wonderfulidea.mp3" type="audio/mpeg">
+        </audio>
+        <audio id="sound-erase" preload="auto">
+            <source src="assets/sounds/undertale_dissaper.mp3" type="audio/mpeg">
+        </audio>
+        <script src="scripts/gameCanvasScript.js"></script>
+        <script src="scripts/hiddenCatScript.js"></script>
+        <script src="scripts/burgerScript.js"></script>
+        <script src="scripts/styleScript.js"></script>
+        <script src="scripts/questionGenScript.js"></script>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/blabla-favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/blabla-favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/blabla-favicon/favicon-16x16.png">
+    <link rel="manifest" href="assets/blabla-favicon/site.webmanifest">
+    <link href="styles.css" type="text/css" rel="stylesheet">
+    <title>shop | BLa Bla BLA</title>
+</head>
+<body>
+    <main>
+        <!-- EVERYPAGE navigation bar menu used across whole site -->
+        <div class="topnav" id="myTopnav">
+            <a href="index.html">home</a>
+            <a href="zine.html">zine</a>
+            <a class="active" href="#shop">shop</a>            
+            <a href="game.html">game</a>
+            <a href="info.html">info</a>
+            <a href="javascript:void(0);" class="burgerIcon" onclick="burgerFunction()"><img src="assets/gifs/burger4.gif" alt="hamburger menu gif"></a>
+            <img id="hidingCow" src="assets/gifs/cow.gif" alt="tiny dancing cow gif" onclick="cowSound()" title="font size changer below">
+        </div>
+        <!-- EVERYPAGE font size changer displayed -->
+        <div class="fontSizeChanger">
+            <span class="small" id="smallA">a</span>
+            <span class="medium" id="mediumA">ă</span>
+            <span class="large" id="largeA">â</span>
+        </div>
+        <!-- SHOPPAGE content -->
+        <h1>blinkies yay...</h1>
+        <!-- first blinky with interactive right clickable attribute via shopScript.js file -->
+        <div id="rightClickMe" class="flex-container">
+            <div class="show"><img src="assets/gifs/blinkies/more/rightclickingwelcomehere.gif" alt="blinky with image and text 'rightclickingwelcomehere'" title="right click to save your favourite blinky"></div>
+        </div>
+        <!-- page description -->
+        <h2>Nothing is for sale.  Everything is free to steal!</h2>
+        <h4 class="highlight">select colour to find your blinky</h4>
+        <!-- filters control display of blinkies according to colour via shopScript.js file -->
+        <div id="blinkyFilterBtnContainer" class="flex-container">
+            <button class="blinkyBtn active" onclick="filterSelection('all')"> Show all</button>
+            <button class="blinkyBtn" onclick="filterSelection('black')"> black</button>
+            <button class="blinkyBtn" onclick="filterSelection('white')"> white</button>
+            <button class="blinkyBtn" onclick="filterSelection('multi')"> multicolour</button>
+            <button class="blinkyBtn" onclick="filterSelection('red')"> red</button>
+            <button class="blinkyBtn" onclick="filterSelection('blue')"> blue</button>
+            <button class="blinkyBtn" onclick="filterSelection('yellow')"> yellow</button>
+            <button class="blinkyBtn" onclick="filterSelection('green')"> green</button>
+            <button class="blinkyBtn" onclick="filterSelection('purple')"> purple</button>
+            <button class="blinkyBtn" onclick="filterSelection('pink')"> pink</button>
+        </div>
+        <!-- start of blinky container -->
+        <div id="blinkyContainer" class="flex-container">
+            <div class="filterDiv black"><img src="assets/gifs/blinkies/black/areyouunhappy.gif" alt="blinky with text 'are you unhappy'"></div>
+            <div class="filterDiv black multi"><img src="assets/gifs/blinkies/black/artist.gif" alt="blinky with image and text 'artist'"></div>           
+            <div class="filterDiv black"><img src="assets/gifs/blinkies/black/breakrules.gif" alt="blinky with text 'break some rules'"></div>
+            <div class="filterDiv black"><img src="assets/gifs/blinkies/black/centipede.gif" alt="blinky with image and text 'centiped'"></div>
+            <div class="filterDiv black"><img src="assets/gifs/blinkies/black/embracemoon.gif" alt="blinky with text 'embrace the moon'"></div>
+            <div class="filterDiv black"><img src="assets/gifs/blinkies/black/evanescence.gif" alt="blinky with image and text 'evanescence'"></div>
+            <div class="filterDiv black"><img src="assets/gifs/blinkies/black/frogprince.gif" alt="blinky with image of frog and text 'i have to kiss how many?'"></div>
+            <div class="filterDiv black"><img src="assets/gifs/blinkies/black/musicplay.gif" alt="blinky with text 'let the music play'"></div>
+            <div class="filterDiv black"><img src="assets/gifs/blinkies/black/nightperson.gif" alt="blinky with text 'night person'"></div>
+            <div class="filterDiv black"><img src="assets/gifs/blinkies/black/stars.gif" alt="blinky with image and text 'i gaze at stars'"></div>
+            <div class="filterDiv black"><img src="assets/gifs/blinkies/black/superhuman.gif" alt="blinky with text 'i used to have super human powers but my therapists took them away'"></div>
+            <div class="filterDiv blue"><img src="assets/gifs/blinkies/blue/dolphins.gif" alt="blinky with image and text 'i heart dolphins'"></div>
+            <div class="filterDiv blue"><img src="assets/gifs/blinkies/blue/dontlike.gif" alt="blinky with  text 'don't like it' plus arrow pointing to X symbol"></div>
+            <div class="filterDiv blue black"><img src="assets/gifs/blinkies/blue/dreams3.gif" alt="blinky with image of cat and text 'sweet dreams'"></div>
+            <div class="filterDiv blue"><img src="assets/gifs/blinkies/blue/goldfish.gif" alt="blinky with image and text 'the goldfish are watching'"></div>
+            <div class="filterDiv blue"><img src="assets/gifs/blinkies/blue/pinhead.gif" alt="blinky with image and text 'no tears please. it's a waste of good suffering'"></div>
+            <div class="filterDiv blue"><img src="assets/gifs/blinkies/blue/pointyears.gif" alt="blinky with image and text 'i have pointy ears'"></div>
+            <div class="filterDiv blue"><img src="assets/gifs/blinkies/blue/questionreality.gif" alt="blinky with text 'question reality'"></div>
+            <div class="filterDiv blue"><img src="assets/gifs/blinkies/blue/transmen.gif" alt="blinky with text 'transmen are real men'"></div>
+            <div class="filterDiv green black"><img src="assets/gifs/blinkies/green/neo.gif" alt="blinky with text 'wake up neo'"></div>
+            <div class="filterDiv green black"><img src="assets/gifs/blinkies/green/paranoidalien.gif" alt="blinky with image and text 'only the paranoid survive'"></div>
+            <div class="filterDiv green"><img src="assets/gifs/blinkies/green/truth.gif" alt="blinky with image and text 'the truth is out there'"></div>
+            <div class="filterDiv multi"><img src="assets/gifs/blinkies/multi/heaven.gif" alt="blinky with image of trees and rainbow"></div>
+            <div class="filterDiv multi"><img src="assets/gifs/blinkies/multi/whereismymind.gif" alt="blinky with image and text 'where is my mind?'"></div>
+            <div class="filterDiv purple yellow"><img src="assets/gifs/blinkies/purple-pink/ancestors.gif" alt="blinky with text 'so many ancestors so little time"></div>
+            <div class="filterDiv purple pink"><img src="assets/gifs/blinkies/purple-pink/boylove.gif" alt="blinky with text 'i luv boys!'"></div>
+            <div class="filterDiv pink black"><img src="assets/gifs/blinkies/purple-pink/dirtymind.gif" alt="blinky with text 'a dirty mind is a wonderful thing'"></div>
+            <div class="filterDiv purple "><img src="assets/gifs/blinkies/purple-pink/ego.gif" alt="blinky with text 'do not feed the ego'"></div>
+            <div class="filterDiv purple pink"><img src="assets/gifs/blinkies/purple-pink/meow.gif" alt="blinky with text 'meow meow meow meow'"></div>
+            <div class="filterDiv purple pink"><img src="assets/gifs/blinkies/purple-pink/mysister.gif" alt="blinky with text 'i love my sister'"></div>
+            <div class="filterDiv red"><img src="assets/gifs/blinkies/red/24hrs.gif" alt="blinky with text 'open 24 hours'"></div>
+            <div class="filterDiv red"><img src="assets/gifs/blinkies/red/5bats.gif" alt="blinky with image of bats"></div>
+            <div class="filterDiv red"><img src="assets/gifs/blinkies/red/ibite.gif" alt="blinky with text 'i bite'"></div>
+            <div class="filterDiv red"><img src="assets/gifs/blinkies/red/killingmesoftly.gif" alt="blinky with  image and text 'killing me softly'"></div>
+            <div class="filterDiv red black"><img src="assets/gifs/blinkies/red/lookout.gif" alt="blinky with image and text 'lookout giant squid'"></div>
+            <div class="filterDiv red"><img src="assets/gifs/blinkies/red/makeout.gif" alt="blinky with image and text 'i wanna makeout'"></div>
+            <div class="filterDiv red"><img src="assets/gifs/blinkies/red/normalppl.gif" alt="blinky with text 'normal people worry me'"></div>
+            <div class="filterDiv red"><img src="assets/gifs/blinkies/red/self.gif" alt="blinky with text 'self expression is not a crime'"></div>
+            <div class="filterDiv white"><img src="assets/gifs/blinkies/white/dreams2.gif" alt="blinky with image and text 'in your dreams'"></div>
+            <div class="filterDiv white pink"><img src="assets/gifs/blinkies/white/magical.gif" alt="blinky with image and text 'magical'"></div>
+            <div class="filterDiv white purple"><img src="assets/gifs/blinkies/white/purple.gif" alt="blinky with text 'i purple you'"></div>
+            <div class="filterDiv yellow"><img src="assets/gifs/blinkies/yellow/hatetalentedpeople.gif" alt="blinky with image and text 'i hate talented people'"></div>
+            <div class="filterDiv yellow"><img src="assets/gifs/blinkies/yellow/idontplay.gif" alt="blinky with text 'i don't play well with others'"></div>
+            <div class="filterDiv yellow black"><img src="assets/gifs/blinkies/yellow/smile.gif" alt="blinky with image and text 'smile'"></div>
+            <!-- NOTE: chatGPT use to help me quickly write the following lines of code by copy pasting the filenames of the blinkies and asking it to generate the necessary div elements and src paths plus some alt text for screen readers... however i fixed the colour filter classes myself-->
+            <div class="filterDiv red black"><img src="assets/gifs/blinkies/more/monstersofthedeep.gif" alt="blinky with image and text 'monstersofthedeep'"></div>
+            <div class="filterDiv purple black"><img src="assets/gifs/blinkies/more/savedragons.gif" alt="blinky with image and text 'savedragons'"></div>
+            <div class="filterDiv orange red black"><img src="assets/gifs/blinkies/more/rightclickingwelcomehere.gif" alt="blinky with image and text 'rightclickingwelcomehere'"></div>
+            <div class="filterDiv white red"><img src="assets/gifs/blinkies/more/practicesafesex.gif" alt="blinky with image and text 'practicesafesex'"></div>
+            <div class="filterDiv purple"><img src="assets/gifs/blinkies/more/iheartgardening.gif" alt="blinky with image and text 'iheartgardening'"></div>
+            <div class="filterDiv multi grey black"><img src="assets/gifs/blinkies/more/dreamwithme.gif" alt="blinky with image and text 'dreamwithme'"></div>
+            <div class="filterDiv white black"><img src="assets/gifs/blinkies/more/biteme.gif" alt="blinky with image and text 'biteme'"></div>
+            <div class="filterDiv purple green"><img src="assets/gifs/blinkies/more/meanpeoplesuck.gif" alt="blinky with image and text 'meanpeoplesuck'"></div>
+            <div class="filterDiv blue"><img src="assets/gifs/blinkies/more/emailsacrosstheocean.gif" alt="blinky with image and text 'emailsacrosstheocean'"></div>
+            <div class="filterDiv blue green"><img src="assets/gifs/blinkies/more/waterdrinker.gif" alt="blinky with image and text 'waterdrinker'"></div>
+            <div class="filterDiv white red black"><img src="assets/gifs/blinkies/more/gameover.gif" alt="blinky with image and text 'gameover'"></div>
+            <div class="filterDiv yellow"><img src="assets/gifs/blinkies/more/getbehindmesatan.gif" alt="blinky with image and text 'getbehindmesatan'"></div>
+            <div class="filterDiv pink purple"><img src="assets/gifs/blinkies/more/imbored.gif" alt="blinky with image and text 'imbored'"></div>
+            <div class="filterDiv purple black"><img src="assets/gifs/blinkies/more/proudgothgrrl.gif" alt="blinky with image and text 'proudgothgrrl'"></div>
+            <div class="filterDiv multi white"><img src="assets/gifs/blinkies/more/ilovemycats.gif" alt="blinky with image and text 'ilovemycats'"></div>
+            <div class="filterDiv yellow white"><img src="assets/gifs/blinkies/more/hugacow.gif" alt="blinky with image and text 'hugacow'"></div>
+            <div class="filterDiv blue green multi"><img src="assets/gifs/blinkies/more/playstationgirl.gif" alt="blinky with image and text 'playstationgirl'"></div>
+            <div class="filterDiv green black"><img src="assets/gifs/blinkies/more/happyhaunting.gif" alt="blinky with image and text 'happyhaunting'"></div>
+            <div class="filterDiv white black"><img src="assets/gifs/blinkies/more/ibelieveinghosts.gif" alt="blinky with image and text 'ibelieveinghosts'"></div>
+            <div class="filterDiv yellow multi"><img src="assets/gifs/blinkies/more/hello2003.gif" alt="blinky with image and text 'hello2003'"></div>
+            <div class="filterDiv purple"><img src="assets/gifs/blinkies/more/iwillsurvive.gif" alt="blinky with image and text 'iwillsurvive'"></div>
+            <div class="filterDiv purple"><img src="assets/gifs/blinkies/more/doyoubelieveinmagic.gif" alt="blinky with image and text 'doyoubelieveinmagic'"></div>
+            <div class="filterDiv green black"><img src="assets/gifs/blinkies/more/arewealone.gif" alt="blinky with image and text 'arewealone'"></div>
+            <div class="filterDiv pink purple"><img src="assets/gifs/blinkies/more/meangirls.gif" alt="blinky with image and text 'meangirls'"></div>
+            <div class="filterDiv purple"><img src="assets/gifs/blinkies/more/loserandproud.gif" alt="blinky with image and text 'loserandproud'"></div>
+        </div>
+        <!-- following links take user outside of website and are styled accordingly -->
+        <h3>External Links:</h3>
+        <a class="extLinks" href="https://y2k.neocities.org/blinkies" target="_blank">y2k.neocities.org</a>
+        <a class="extLinks" href="https://99gifshop.neocities.org/" target="_blank">99gifshop.neocities.org</a>
+        <a class="extLinks" href="https://sadgrl.online/" target="_blank">sadgrl.online</a>
+        <!-- explanatory comment for above links -->
+        <p>Credits to neocities for keeping the old internet alive.  Take a look around some of our favourite websites (linked above) to find more cool GIFs, and articles about why the internet should be free(d), or how NFTs are bad for the environment.</p>
+    </main>
+    <!-- Footer contains all soundeffect files which are preloaded on page load, and .js script files -->
+    <footer>
+        <audio id="sound-cownotcow" preload="auto">
+            <source src="assets/sounds/undertale_weirdbirds.mp3" type="audio/mpeg">
+        </audio>
+        <audio id="sound-savepoint" preload="auto">
+            <source src="assets/sounds/undertale_savepoint.mp3" type="audio/mpeg">
+        </audio>
+        <script src="scripts/burgerScript.js"></script>
+        <script src="scripts/styleScript.js"></script>
+        <script src="scripts/shopScript.js"></script>
+    </footer>
+</body>
+</html>

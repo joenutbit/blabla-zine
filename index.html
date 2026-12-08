@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/blabla-favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/blabla-favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/blabla-favicon/favicon-16x16.png">
+    <link rel="manifest" href="assets/blabla-favicon/site.webmanifest">
+    <link href="styles.css" type="text/css" rel="stylesheet">
+    <title>home | BLa Bla BLA</title>
+</head>
+<body>
+    <main>
+        <!-- EVERYPAGE navigation bar menu used across whole site -->
+        <div class="topnav" id="myTopnav">
+            <a class="active" href="#home">home</a>
+            <a href="zine.html">zine</a>
+            <a href="shop.html">shop</a>
+            <a href="game.html">game</a>
+            <a href="info.html">info</a>
+            <a href="javascript:void(0);" class="burgerIcon" onclick="burgerFunction()"><img src="assets/gifs/burger4.gif" alt="hamburger menu gif"></a>
+            <img id="hidingCow" src="assets/gifs/cow.gif" alt="tiny dancing cow gif" onclick="cowSound()" title="font size changer below">
+        </div>
+        <!-- EVERYPAGE font size changer displayed -->
+        <div class="fontSizeChanger">
+                <span class="small" id="smallA">a</span>
+                <span class="medium" id="mediumA">ă</span>
+                <span class="large" id="largeA">â</span>
+        </div>
+        <!-- HOMEPAGE content -->
+        <img src="assets/gifs/catdance.gif" alt="big dancing cat gif" onclick="catSound()">
+        <h1>bla bla bla...</h1>
+        <h2>this website is an ode to</h2>
+        <h3 class="highlight">'Bla Bla: alternative conversation club'</h3>
+        <p>making space to ask questions & struggle to answer them
+        <br>
+        talking, drawing & sharing ideas
+        <br>
+        in Saigon, Vietnam
+        <br>
+        RIP 2021
+        </p>
+        <h4>LONG LIVE THE INTERNET!<br>＼(＾▽＾)／</h4>
+        <br>
+        <br>
+        <!-- link to report about project -->
+        <a class="extLinks" href="report.html" target="_blank">my report</a>
+    </main>
+    <!-- Footer contains all soundeffect files which are preloaded on page load, and .js script files -->
+    <footer>
+        <audio id="sound-cownotcow" preload="auto">
+            <source src="assets/sounds/undertale_weirdbirds.mp3" type="audio/mpeg">
+        </audio>
+        <audio id="sound-meow" preload="auto">
+            <source src="assets/sounds/undertale_cattrill.mp3" type="audio/mpeg">
+        </audio>
+        <script src="scripts/meowScript.js"></script>
+        <script src="scripts/burgerScript.js"></script>
+        <script src="scripts/styleScript.js"></script>
+    </footer>
+</body>
+</html>

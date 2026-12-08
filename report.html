@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/blabla-favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/blabla-favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/blabla-favicon/favicon-16x16.png">
+    <link rel="manifest" href="assets/blabla-favicon/site.webmanifest">
+    <title>PROJECT REPORT</title>
+</head>
+<body>
+    <!-- report has no CSS styling to distinguish it from my project -->
+    <h1>Report on ‘BLa Bla BLA’ website</h1>
+    <h3>by Joseph Tyler</h3>
+    <h2>Introduction</h2>
+    <p>
+        The website that I have created is a playful online development of a club that I used to run in Saigon called ‘Bla Bla: alternative conversation club’.  Back in the IRL club we made several collages from drawings made during conversations and intended to become a small ‘zine’ type book.  This website is designed as a way to share that zine with a wider audience (on the ‘zine’ page), and also to create an online URL version of similar themes raised by the original IRL club: creating a space to stimulate users to think differently about the world, while having fun at the same time.
+        <br>
+        <br>
+        The website is made up of 5 pages (as required) which are responsive, so some details look different on phone size screens, for example the ‘burger’ menu is only visible on small screens; there are also a few ‘responsive-messages’ which are designed only to appear on screen sizes where certain functions may not work properly, such as for the drawing app on the ‘game’ page which has a ‘problem message’ when the screen is too small to use the mouse properly, and too big to be in the ‘touch screen’ mode.  All pages are created from scratch using individual HTML files, that all refer to the same CSS styles sheet.  There are several JS script files placed in the footer of each page to enhance the user’s interactive experience.  I have not made use of any templates or libraries, however, where relevant in my files I have explicitly stated and referenced if code has been adapted from code or tutorials found on the internet.
+    </p>
+    <h2>Inspiration</h2>
+    <p>
+        I use a lot of GIFs on my website, and a few kaomoji ＿φ( °-°)/ symbol creations.  The main inspiration for this comes from <strong>webcore aesthetics</strong> that have grown popular (again) recently amongst some online communities, such as <a href="https://neocities.org/" target="_blank">neocities.org</a> - a webhosting platform which makes it easy for new and experienced webcreators to build pages and share tools for making ‘oldskool’ websites that look like the ‘geocities’ or ‘myspace’ webpages of days-gone-by.  I link to several neocities pages in my website as a way of referencing some of the images I use, and encouraging users to go and find out more about this community without forcing them to do so.  I do this on the ‘shop’ that is not really a shop webpage of my website.
+        <br>
+        <a href="https://neocities.org/browse?sort_by=followers&tag=webcore" target="_blank"><img src="assets/report-images/neocities_webcoresearch.png" alt="screenshot showing tag-search results for 'webcore' on neocities.org" height="300"></a>
+        <br>
+        I’m inspired by the <strong>community of sharing ideas</strong> encouraged on platforms like ‘neocities’, as well as by ‘w3schools’, ‘stackoverflow’ and other programming websites that have made it much easier for me to implement certain features on my website, such as the carousel on the zine page and the drawing app on the game page.  (Please note I have referenced where code has been used and adapted, and I have made every effort to understand and correct code that has been directly copied into my files for this website).
+        <br>
+        <br>
+        I’m inspired by <strong>videogame music</strong> and may have overindulged in using ‘undertale’ soundbites throughout the pages of this project.  I was careful to avoid making the volume intrusive, but I apologise if there are any noisy surprises when you click those buttons.  And I have made sure to reference where I took the sound files from to avoid copyrighting issues.
+    </p>
+    <h2>Accessibility</h2>
+    <p>
+        Each page of my website has a font size changer similar to the one described in video 7.3.5 of our Web Development course.  It allows users with a mild visual impairment, or a high resolution screen to increase the size of the font in order to read information more clearly.  I designed it to only increase the size of main text in the webpage, so it does not affect the navigation menu or font-size selector itself.
+        <br>
+        <br>
+        I provided ‘alt-text’ for every image on my website, so that screen reader users will have access to more information about what this very visual website is expressing.
+        <br>
+        <br>
+        I grew very keen to understand more about screen readers and visual impairments since starting this course, and wish that I could have implemented more to make aspects such as my ‘zine’ carousel more accessible to blind users in particular.  I attempted to implement the <a href="
+        https://www.w3.org/WAI/ARIA/apg/" target="_blank">WAI-ARIA Authoring Practices Guide</a> mentioned by Spyros Argalias in his tutorial that I researched to make my carousel (although I actually used a simpler design from w3 schools), if I had more time to research it I would be very interested to learn more about this.
+        <br>
+        <br>
+        There are several other accessibility concerns that I would like to address if I had more time:
+        <ul>
+            <li>to make the sound effects useable somehow by a screen reader in a fun way</li>
+            <li>to add information about the explicit content of zine pages for screen readers</li>
+            <li>to add a ‘theme selector’ so that users with epilepsy aren’t forced to use the flashy background</li>
+        </ul>
+    </p>
+    <h2>Usability</h2>
+    <p>
+        I have attempted to make sure that my website is easy to navigate using a ‘navigation bar’ that displays at the top of every page of my desktop website, and via a (literal) burger menu on phone screens.  Also, on the game page, the drawing canvas responds to touch instead of mouse clicks.
+        <br>
+        <br>
+        For pages such as the game and shop I have included ‘titles’ on certain &lt;image&gt; and &lt;button&gt; elements so that patient users can learn more about how to use the page by accidentaly (and maybe later purposefully) hovering over those elements and waiting for the message to display.
+        <br>
+        <br>
+        I also included a hidden cat on the game page, which appears when the user hovers their mouse over a GIF using javascript, and features a sound triggered by the mouse leaving that GIF object.  And a button also on the ‘game’ page that says ‘submit’ but actually just clears the &lt;canvas&gt; drawing pad.  Features of my website like this are intentionally slightly unclear how to use, in order to create an exciting user experience that encourages them to interact with the webpage in a way that stimulates curiousity.  There are also a lot of sound elements which users may not find at first, especially if their speakers are turned down, but they would not lose the overall fun of the website I think without this… just something to discover if they decide to revist the site.
+        <br>
+        <br>
+        However, I still try to make things that are clickable, such as the ‘retro buttons’ user friendly and obvious by using ‘hoverable’ and ‘active’ colour/ shadow changing states in the CSS that are intuitive for the user.
+    </p>
+    <h2>Learning</h2>
+    <p>
+        I taught myself a lot, by researching things on the web, and sometimes asking chatGPT for guidance, to make my website work in the way that I want it to, and I still have so many things that I did not (yet) have time to learn more about.  Three things I want to discuss in particular are:
+        <ol>
+            <li>how to build the carousel</li>
+            <li>how to make the burger icon display the navigation menu</li>
+            <li>adding sound effects</li>
+        </ol>
+        The first thing that I wanted to ensure was that I was able to display the handmade zine pages on my website in a fun way.  I considered using some sort of sideways scrolling, but am aware that this isn’t popular, and I hoped to create some sort of page turning effect, but knowing that CSS animations were not really complex enough, I thought to research javascript techniques.  Some information that I found was too complex for me to implement, such as Spyros Argalias’ tutorial (that I mentioned earlier), but I found a relatively straight forward one on w3schools that I could import and then modify to fit my images.  I also wanted to use GIF finger pointers and not the commonly used ‘chevrons’ so I need to modify my code to allow this.  During the process I also learned about ARIA attributes, which I attempt to use correctly to handle certain aspects of my page-turner/ carousel.  I am not 100% happy with the animation that happens when pages turn, as I would prefer to have created something that either appears to slide pages in from behind the screen or actually opens like a book; however, I think adding the sound effect when the user clicks the finger provides a satisfying user experience for this part of my website.
+        <br>
+        <br>
+        Knowing a bit about burger menus already, I was quick to jump to use the witty burger GIF icon that I found on <a href="https://gifcities.org/" target="_blank">gifcities.org</a>, rather than the more commonly used ‘three lines’, however, as the height of the image interferred with the styling of my current navigation menu, I needed to try some different techniques to make the styling look and feel correct with the font I was using.  I researched different ways to make the clicking of burger menus work on w3schools, and I would ideally have liked something that feels more like a game animation when the user clicks the burger (perhaps even temporarily displaying a ‘hamburger menu’); however, I decided that a simple boolean was more appropriate for optimal functioning of the website on small devices… and to allow more time to complete other aspects of my website and its responsiveness.
+        <br>
+        <br>
+        Adding sounds to my website was one of the final additions I made to complete the project.  I quite easily found some simple functions to do this on ‘stackoverflow’ and tried to teach myself more about the &lt;audio&gt; tag and its various attributes and events, as well as the required vanilla javascript for setting volume and play functionality to the sound effects, so that I could make the user experience fairly intuitive, but try to use different types of user interaction with the page effectively to make the experience more varied across different parts of my website.  I did not have time to fully implement ‘touch’ modifications to certain triggers for the sound, but believe that a lot of it may still work responsively as it appears to do so when I used google chrome to ‘inspect’ touches.  I was also concerned about whether the sound effects that I found on <a href="https://www.myinstants.com/en/search/?name=undertale" target="_blank">myinstants.com</a> were legally allowed to be used on my website, so I copy pasted the ‘terms of use’ from that website into chatGPT and asked if it was legally OK to use them for my project.  ChatGPT suggested I use proper attribution, which I hope I did correctly by adding a link to the info page of my website (see <a href="#appendix_1">appendix I</a> for more info on this).
+    </p>
+    <h2>Evaluation I</h2>
+    <p>
+        I feel that my website has a strong visual aesthetic, and sense of continuity throughout all pages.  It directs the user where to click by having ‘cursor: pointer’ on hover for (most) clickable features, and frequent but inoffensive (quiet) sound effects on many of these, plus on some GIF images where the cursor isn’t turned into a pointer… as these are just for fun, they don’t take the user to a new page or change the page in any way.
+        <br>
+        <br>
+        I think that my page and images in particular respond well to being resized on desktop, e.g. on the zine page and info page (for the zine the image will get bigger, but on the info page the static images grow and shrink, whilst the sideways scrolling images are fixed size).  Every page is also responsive to being shrunk down to phone-screen size, in particular the burger menu is triggered and the drawing &lt;canvas&gt; is touchable on the game page.
+        <br>
+        <br>
+        I think I created a fairly tidy directory, with explanatory titles on script files and appropriate folders for all of my other assets.  My code includes lots of comments throughout all HTML, CSS and JS files.  In the future I would like to learn how to follow a more systematic approach to achieve total clarity within my comments on coded documents, but feel that as this is a project to be marked for a university course, rather than appear online, it was more important to explain what I was doing and when I was copying/ referencing code, rather than follow some sort of industry standard like a realworld website.
+    </p>
+    <h2>Evaluation II</h2>
+    <p>
+        There are several concerns I have about the responsiveness of my website which would probably require further testing, including making sure the website isn’t too heavy for mobile users (some assets such as sound files might not be relevant for them and should not be downloaded); there could also be problems if the ‘backup’ font is used, as for example in responsive menu for mobile phone sized screens, it is wider than the space provided for my custom font.
+        <br>
+        <br>
+        I would have liked to added a zoom tool to the zine carousel, but I did not have time to research further into this… and felt that a simple copying of w3schools tutorial wasn’t going to be as impressive as I would like it to be.
+        <br>
+        <br>
+        I also am not super happy with the CSS animations on the info page of the website, particularly the automatic sideways animation that starts in a funny place on the screen when the window is wide, and I would like to understand more about how these work to create proper infinite scrolls, as I believe it is probably better to use more CSS rather than always trying to execute javascript techniques for faster websites.
+        <br>
+        <br>
+        I would also want to spend more time to learn properly how to create a theme changer for my website, like the one on <a href="https://sadgrl.online/" target="_blank">sadgrl.online</a> and many other neocities websites, which could change the background of the whole website for users with light-sensitivity accessibility concerns, and also to allow the user to just select the font size once for the entirety of their visit to the website, rather than each time that they change to a new page.
+        <br>
+        <a href="https://sadgrl.online/" target="_blank"><img src="assets/report-images/themechooser.png" alt="screenshot showing 'choose theme' 'sadgrl.online' or 'cozy cat cafe'" height="100"></a>
+        <br>
+        Also, I do feel a bit guilty that the ‘submit’ button on the game page is really just an eraser of the &lt;canvas&gt; element.  And would wish to create some sort of way to make this a tool for providing the webhost with the users’ answer to the questions and potentially create a ‘hall of fame’ somewhere on the website that could display the users’ answers.  However, I anticipate that this would require knowledge of .php or some sort of server-side interactivity that I am not currently confident to build, nor would be appropriate for this project.         
+    </p>
+    <h2>Resources</h2>
+    <ol>
+        <li>Internet Archive, ‘GifCities: The GeoCities Animated GIF Search Engine’, no date. [Online]. Available: <a href="https://gifcities.org/" target="_blank">https://gifcities.org/</a> [Accessed: 6 August 2023]</li>
+        <li>Eckles, Stephanie, ‘CSS Button Styling Guide’, 2020. [Online]. Available: <a href="https://moderncss.dev/css-button-styling-guide/" target="_blank">https://moderncss.dev/css-button-styling-guide/</a> [Accessed: 6 August 2023]</li>
+        <li>Eckles, Stephanie, ‘ButtonBuddy: Accessible button contrast generator’, 2022. [Online]. Available: <a href="https://buttonbuddy.dev/" target="_blank">https://buttonbuddy.dev/</a> [Accessed: 6 August 2023]</li>
+        <li>Stoyles, B., ‘Retro Buttons’ (unknown), no date. [Source Code]. <a href="https://codepen.io/Brandon-Stoyles/pen/RajYmd" target="_blank">https://codepen.io/Brandon-Stoyles/pen/RajYmd</a> [Accessed: 6 August 2023]</li>
+        <li>w3schools, ‘How TO - Top Navigation’, 1999-2023. [Online]. Available: <a href="https://www.w3schools.com/howto/howto_js_topnav.asp" target="_blank">https://www.w3schools.com/howto/howto_js_topnav.asp</a> [Accessed: 10 August 2023]</li>
+        <li>w3schools, ‘How TO - Slideshow’, 1999-2023. [Online]. Available: <a href="https://www.w3schools.com/howto/howto_js_slideshow.asp" target="_blank">https://www.w3schools.com/howto/howto_js_slideshow.asp</a> [Accessed: 10 August 2023]</li>
+        <li>Argalias, Spyros, ‘Carousel slider tutorial with HTML, CSS and JavaScript’, 2022. [Online]. Available: <a href="https://programmingduck.com/articles/javascript-carousel" target="_blank">https://programmingduck.com/articles/javascript-carousel</a> [Accessed: 11 August 2023]</li>
+        <li>w3schools, ‘W3.CSS Slideshow’, 1999-2023. [Online]. Available: <a href="https://www.w3schools.com/w3css/w3css_slideshow.asp" target="_blank">https://www.w3schools.com/w3css/w3css_slideshow.asp</a> [Accessed: 12 August 2023]</li>
+        <li>99gifshop, ’99 GIF Shop’, no date. [Online]. Available: <a href="https://99gifshop.neocities.org/" target="_blank">https://99gifshop.neocities.org/</a> [Accessed: 27 August 2023]</li>
+        <li>w3schools, ‘How TO - Responsive Top Navigation’, 1999-2023. [Online]. Available: <a href="https://www.w3schools.com/howto/howto_js_topnav_responsive.asp" target="_blank">https://www.w3schools.com/howto/howto_js_topnav_responsive.asp</a> [Accessed: 27 August 2023]</li>
+        <li>Sorrentino, John, ‘favicon.io', 2023. [Online]. Available: <a href="https://favicon.io/favicon-generator/" target="_blank">https://favicon.io/favicon-generator/</a> [Accessed: 2 September 2023]</li>
+        <li>nemo011, ‘Build a Theme Switcher for Your Website with JavaScript’, 2023. [Online]. Available: <a href="https://www.studytonight.com/post/build-a-theme-switcher-for-your-website-with-javascript" target="_blank">https://www.studytonight.com/post/build-a-theme-switcher-for-your-website-with-javascript</a> [Accessed: 2 September 2023]</li>
+        <li>w3schools, ‘CSS Layout - Overflow’, 1999-2023. [Online]. Available: <a href="https://www.w3schools.com/css/css_overflow.asp" target="_blank">https://www.w3schools.com/css/css_overflow.asp</a> [Accessed: 2 September 2023]</li>
+        <li>Web Dev Simplified, ‘How To Create Custom Scrollbar In CSS’, 2021. [Online]. Available: <a href="https://youtu.be/v_8CmC6cwUs?si=CznkFFgay62uU8AI" target="_blank">https://youtu.be/v_8CmC6cwUs?si=CznkFFgay62uU8AI</a> [Accessed: 3 September 2023]</li>
+        <li>w3schools, ‘How TO - Filter Elements’, 1999-2023. [Online]. Available: <a href="https://www.w3schools.com/howto/howto_js_filter_elements.asp" target="_blank">https://www.w3schools.com/howto/howto_js_filter_elements.asp</a> [Accessed: 3 September 2023]</li>
+        <li>Sok, Sophanarith, ‘How to build a random quote generator with JavaScript and HTML, for absolute beginners’, 2016. [Online] Available: <a href="https://www.freecodecamp.org/news/creating-a-bare-bones-quote-generator-with-javascript-and-html-for-absolute-beginners-5264e1725f08/" target="_blank">https://www.freecodecamp.org/news/creating-a-bare-bones-quote-generator-with-javascript-and-html-for-absolute-beginners-5264e1725f08/</a> [Accessed: 5 September 2023]</li>
+        <li>Nitin, ‘Draw on HTML5 Canvas using a mouse’, 2019. [Source Code]. Available: <a href="https://stackoverflow.com/questions/2368784/draw-on-html5-canvas-using-a-mouse/59480783#59480783" target="_blank">https://stackoverflow.com/questions/2368784/draw-on-html5-canvas-using-a-mouse/59480783#59480783</a> [Accessed: 10 September 2023]</li>
+        <li>w3schools, ‘HTML DOM Element getBoundingClientRect(), 1999-2023. [Online]. Available: <a href="https://www.w3schools.com/jsref/met_element_getboundingclientrect.asp" target="_blank">https://www.w3schools.com/jsref/met_element_getboundingclientrect.asp</a> [Accessed: 10 September 2023]</li>
+        <li>Lety, ‘Infinite horizontal scrolling image loop?’, 2020. [Source Code]. Available: <a href="https://stackoverflow.com/questions/59980269/infinite-horizontal-scrolling-image-loop" target="_blank">https://stackoverflow.com/questions/59980269/infinite-horizontal-scrolling-image-loop</a> [Accessed: 11 September 2023]</li>
+        <li>w3schools, ‘CSS Animations’, 1999-2023. [Online]. Available: <a href="https://www.w3schools.com/Css/css3_animations.asp" target="_blank">https://www.w3schools.com/Css/css3_animations.asp</a> [Accessed: 11 September 2023]</li>
+        <li>Myinstants, ‘Myinstants > Sounds > Undertale Soundboard’, 2010. [Online]. Available: <a href="https://www.myinstants.com/en/search/?name=undertale" target="_blank">https://www.myinstants.com/en/search/?name=undertale</a> [Accessed: 12 September 2023]</li>
+        <li>w3schools, ‘HTML &lt;audio&gt; Tag’, 1999-2023. [Online]. Available: <a href="https://www.w3schools.com/tags/tag_audio.asp" target="_blank">https://www.w3schools.com/tags/tag_audio.asp</a> [Accessed: 12 September 2023]</li>
+        <li>OpenAI, ‘ChatGPT: GPT-3.5’, 2023. [Online]. Available: <a href="https://chat.openai.com/" target="_blank">https://chat.openai.com/</a> [Accessed: 12 September 2023]</li>
+    </ol>
+    <h2 id="appendix_1">Appendix I</h2>
+    <h3>ChatGPT question: 12 September 2023</h3>
+    <p>
+        Comments from ChatGPT when prompted with ‘Terms of Use’ (link: https://www.myinstants.com/en/terms_of_use.html) from ‘My Instants’ website, regard legality of use of sounds in my project, along with question: “do these terms of use allow me to use sounds from this website on my website project? I’m a student and it’s for a university project”
+    </p>
+    <blockquote>
+        “If you are a student working on a project and intend to use sounds from the Myinstants website for educational purposes as part of your project, it is likely that your use falls under the category of personal, noncommercial use. Based on the terms of use you provided, the website grants a limited license for personal, noncommercial use.<br>
+	    "However, it's essential to adhere to the terms of use and the acceptable use policy of the website. Make sure that your use of the sounds complies with these terms and that you are not violating any of the website's restrictions or policies.<br>
+	    "Also, be sure to attribute the sounds properly if required by the terms of use or if it's considered good practice. Providing proper attribution helps ensure that you are using the content in a respectful and legal manner.”
+    </blockquote>
+    <h2>Appendix II</h2>
+    <h3>Wireframes & Mockups - photos & screenshots</h3>
+    <h4>Early designs (using ‘sketch’ application)</h4>
+        <p>Includes language selector that I decided not to implement as it would take too long to translate all pages.</p>
+        <img src="assets/report-images/olddesignhome.png" alt="old design idea" height="300">
+        <img src="assets/report-images/olddesignidea.png" alt="old design idea 2" height="300">
+    <h4>Later Wireframes for Homepage</h4>
+        <img src="assets/report-images/homepagewireframe.png" alt="homepage wireframe" height="300">
+    <h4>Hand drawn design for 'Shop' & 'Game' pages</h4>
+        <img src="assets/report-images/shopdesign.jpeg" alt="shop page design handdrawn" height="300">
+        <img src="assets/report-images/gamedesign.jpeg" alt="game page design handdrawn" height="300">
+</body>
+</html>
